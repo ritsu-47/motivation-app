@@ -1,5 +1,10 @@
 # マイ名言アプリ（motivation-app）
 
+- **公開アプリ（デモ）**: https://motivation-app-m4tagmg2afustjdsfjvvao.streamlit.app/
+- **リポジトリ**: https://github.com/ritsu-47/motivation-app
+
+※ 初回アクセス時はスリープ解除のため起動に数十秒かかる場合があります。
+
 日々のモチベーションを高めるための、Python / Streamlit 製の個人Webアプリケーションです。  
 365件の初期名言データに加え、Supabase（PostgreSQL）と連携した名言の追加・保存、および一覧画面での「いいね」機能を備えています。
 
