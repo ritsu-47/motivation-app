@@ -1,0 +1,7 @@
+﻿.streamlit/secrets.toml
+my_quotes.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
